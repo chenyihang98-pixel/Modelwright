@@ -6,6 +6,26 @@
 
 The installer updates itself. For the portable build and the zip, download the new version from [Releases](https://github.com/chenyihang98-pixel/Modelwright/releases).
 
+## 0.1.36 (2026-12-01)
+
+This version follows the providers and revises the interface text: models that are switched off, or soon will be, move to their successors by themselves, and the wording is shorter and consistent throughout.
+
+**Improved**
+- Retired models move to their successors: Qwen3.8-Flash, Kimi K3, Claude Sonnet 5.5, GPT Image 2.5 Flare; a relay address you typed in keeps its names
+- The prompt LLM gets each provider’s documented reasoning setting, so answers are cut off less often
+- GPT Image 2.6 shows a per-image estimate; Tripo Chat Image prices follow size and quality
+- Meshy reference images may be WebP
+- All interface text was revised to be shorter and consistent
+- Unity plugin 0.1.37, with its window and messages reworded; sending upgrades the plugin in the project
+
+**Fixed**
+- A failed Tripo task said nothing was charged; the Tripo console is what counts
+- On a Tripo texture job, “Remove baked lighting” was not sent as the switch showed
+- When a Meshy refine could not be created, the paid preview model was not kept
+- After a project was moved or replaced, “Send again” from the history could go into another project
+- An outdated plugin’s window asked for a button the app does not have; it now points to the Engine page
+- The plugin’s LOD cull height said 0–1; its real range is 0–0.5
+
 ## 0.1.35 (2026-11-22)
 
 This version follows two provider changes: Volcengine Ark switches Seedream 4.5, 4.0 and 5.0 Lite off on 24 November at 14:00 Beijing time, so settings that used them move to Seedream 5.0 Pro and are billed at its price; the Tripo versions retired on 1 December move to newer ones by themselves.
