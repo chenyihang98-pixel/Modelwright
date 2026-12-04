@@ -6,6 +6,26 @@
 
 The installer updates itself. For the portable build and the zip, download the new version from [Releases](https://github.com/chenyihang98-pixel/Modelwright/releases).
 
+## 0.1.37 (2026-12-04)
+
+This version is about files and costs: the asset library, your own files in Unity projects and the costs of cloud tasks are better protected, and a set of problems that damaged models, repainted textures or motions are fixed.
+
+**Improved**
+- Unity plugin 0.1.38: materials look as in a direct import, a model of several parts gets a collider on every part, and the playground places a model by what is drawn; sending upgrades the plugin in the project
+- When an import would take a model past 32 motions, you choose which to keep
+- WebP textures can be repainted; importing .gltf, OBJ and FBX keeps their scenes and the textures next to them
+- Post-processing a large model that keeps its faces and gets three LODs is about five times faster
+- Provider updates: a Tripo result past its 7-day retention is reported as deleted and the next step uses the file in the library; the Bailian key link opens the new console; Qwen3-VL-Plus retires on 1 March 2027 and Qwen3.8-Flash is used from that day
+
+**Fixed**
+- Moving a library again after an interrupted move could delete the only remaining copy of a model
+- While the settings file could not be read, the library wrote into the default location
+- Sending to Unity could overwrite textures, animations, materials and prefabs you added or edited in the delivery folder
+- When it was unclear whether a cloud submission went through, changing the account could order again or claim another client’s task
+- A batch cap undercounted what was spent after retries, a resumed batch or cleared history; a stopped batch could still start a new paid step
+- Clearing the cache deleted files of running tasks and a downloaded update; answering “Yes” when uninstalling deleted other files in the library folder
+- Post-processing lost instances, a third UV set and expressions; weight fixing after switching versions used the previous version’s data
+
 ## 0.1.36 (2026-12-01)
 
 This version follows the providers and revises the interface text: models that are switched off, or soon will be, move to their successors by themselves, and the wording is shorter and consistent throughout.
